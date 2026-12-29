@@ -1,11 +1,11 @@
 class Solution {
 public:
     vector<string> letterCombinations(string digits) {
-     vector<string>res;
-     vector<string>mp={"","","abc","def","ghi","jkl","mno","pqrs","tuv","wxyz"};
-     string s="";
-     solve(0,digits,res,mp,s);
-     return res;   
+        vector<string>res;
+        vector<string>mp={"","","abc","def","ghi","jkl","mno","pqrs","tuv","wxyz"};
+        string s="";
+        solve(0,digits,res,mp,s);
+        return res;
     }
     void solve(int i,string &digits,vector<string>&res,vector<string>&mp,string &s){
         if(i==digits.size()){
